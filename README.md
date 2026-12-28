@@ -77,68 +77,11 @@ To change the app's own currency, open **Settings, Currency**:
 
 ## Cloud backup, sync, and sharing
 
-These need a server. Supabase gives you one for free, and it's yours alone. Setting it up takes about five minutes, once:
-
-1. Make a project at [supabase.com](https://supabase.com/dashboard). For Indonesia, pick the region Southeast Asia (Singapore). The app doesn't need the database password.
-2. Open **SQL Editor**, paste everything from `server/skema.sql`, and press **Run**. Supabase may ask if you're sure, because the file contains `delete`. Those lines only clear out deleted books and old invite codes, so go ahead.
-3. Open **Authentication, Sign In / Providers, Email** and turn off **Confirm email**. Do this before you make your first account.
-4. Press **Connect** at the top of the project. Copy the project URL and the publishable key into `js/server.js`, then build the Android app. Or type them in the app, under **Settings, Set up cloud sync**.
-
-The URL and the publishable key may be seen by others. Your password and the rules in `server/skema.sql` protect your data. Never use the secret key (`sb_secret_…`) here.
-
-Then create an account in **Settings, Cloud and sharing**, and sign in with it on your other devices. From then on every change is backed up a moment after you make it. Other devices that have the app open show it within about 15 seconds. Without internet everything keeps working, and changes are sent later. If two devices change the same transaction, the newest change wins.
-
-**Share with family.** Choose **New book, Shared**. A book has its own wallets, transactions, and plans. The invite code works for two days. The others choose **New book, Join** and type it. Up to 20 people can use one book, and each transaction shows who added it.
-
-Good to know:
-
-- Supabase pauses a free project that is hardly used for a week. It emails you first. Your devices keep working, and you can wake the project up at supabase.com for up to a year.
-- When everyone has an account, turn off **Allow new users to sign up** on the same page as in step 3.
-- There is no password reset by email. Change it on a device that is still signed in, or run this in the SQL Editor:
-  ```sql
-  update auth.users set encrypted_password = extensions.crypt('new password', extensions.gen_salt('bf')) where email = 'you@example.com';
-  ```
-- To delete your account, open **Settings**, tap your email, then **Delete account**. Its backup is deleted too. Shared books stay for the others in them.
-- After updating the app, run `server/skema.sql` again. It keeps your data.
-- If you publish your own copy, leave `js/server.js` empty. With your URL and key in it, anyone who finds the page can make an account on your server.
+These need a server. Supabase gives you one for free, and it's yours alone. Setting it up takes about five minutes, once. **[Set it up, step by step](docs/cloud.md)**. The same page covers sharing a book with family, changing a password, and deleting your account.
 
 ## Android app
 
-### Install the tools, once
-
-For Arch Linux. Together they're about 700 MB to download.
-
-1. Java and Node.js.
-   ```
-   sudo pacman -S --needed jdk21-openjdk nodejs npm
-   ```
-2. Google's command-line tools.
-   ```
-   mkdir -p ~/Android/Sdk/cmdline-tools && cd ~/Android/Sdk/cmdline-tools
-   curl -O https://dl.google.com/android/repository/commandlinetools-linux-17093898_latest.zip
-   unzip commandlinetools-linux-17093898_latest.zip && mv cmdline-tools latest
-   ```
-3. The Android parts. Installing them means agreeing to [Google's SDK terms](https://developer.android.com/studio/terms). A warning that `sdkmanager` is deprecated is fine.
-   ```
-   ~/Android/Sdk/cmdline-tools/latest/bin/sdkmanager "platform-tools" "platforms;android-37.0" "build-tools;36.0.0"
-   ```
-
-### Build and install
-
-```
-apk/bangun.sh
-```
-
-This makes `Money-Tracker.apk` in this folder, for Android 8 and newer. The first time it downloads about 700 MB, so use Wi-Fi. After that it takes a minute or two.
-
-- **With a USB cable.** On the phone, turn on USB debugging in Developer options. Connect it and run `apk/bangun.sh --pasang`.
-- **Without a cable.** Send the APK to the phone and open it. Android asks once if you allow installing from there.
-
-After changing the app, run the same command again. The new version installs over the old one and keeps your data.
-
-**Keep a copy of `apk/kunci/` somewhere safe.** It holds the key that signs the app. Without it a new version can't replace the installed one, and you'd have to back up, remove the app, and install it again.
-
-During 2027 Android starts asking for a verified developer when you install an APK from outside a store. [Installing with a USB cable stays possible](https://developer.android.com/developer-verification/guides/faq) without that.
+Most people only need the APK from [Releases](../../releases/latest). To build it yourself, follow **[Build the Android app](docs/android.md)**.
 
 ### Home screen widget and app lock
 
@@ -202,6 +145,7 @@ The code comments and most file names are in Indonesian. This is where things ar
 | `apk/` | Turns the files above into that app, with Capacitor |
 | `server/skema.sql` | The tables and rules for your Supabase project |
 | `sw.js`, `manifest.webmanifest` | Lets the browser version install and open without internet |
+| `docs/` | Guides for cloud sync and for building the Android app |
 | `tests/` | Tests for the maths, currencies, language, saving, sync, receipts, and files |
 
 ## Credits and license

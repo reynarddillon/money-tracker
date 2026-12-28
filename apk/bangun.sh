@@ -6,12 +6,12 @@ set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 stop() { printf '\n%s\n' "$1" >&2; exit 1; }
 
-# Alat yang dibutuhkan. Cara memasangnya ada di README.
+# Alat yang dibutuhkan. Cara memasangnya ada di docs/android.md.
 jdk='' sdk=''
 for d in "${JAVA_HOME:-}" /usr/lib/jvm/java-21-openjdk; do [ -n "$d" ] && "$d/bin/javac" -version 2>&1 | grep -q ' 21\.' && jdk=$d && break; done
 [ -n "$jdk" ] || stop 'JDK 21 belum terpasang: sudo pacman -S --needed jdk21-openjdk'
 for d in "${ANDROID_HOME:-}" "$HOME/Android/Sdk" /opt/android-sdk; do [ -n "$d" ] && [ -d "$d/platforms" ] && sdk=$d && break; done
-[ -n "$sdk" ] || stop 'Android SDK belum terpasang di ~/Android/Sdk. Langkahnya ada di README.'
+[ -n "$sdk" ] || stop 'Android SDK belum terpasang di ~/Android/Sdk. Langkahnya ada di docs/android.md.'
 command -v npm >/dev/null || stop 'Node.js dan npm belum terpasang: sudo pacman -S --needed nodejs npm'
 [ "$(node -p 'parseInt(process.versions.node)')" -ge 24 ] || stop 'Node.js minimal versi 24. Perbarui dengan: sudo pacman -Syu'
 export JAVA_HOME=$jdk ANDROID_HOME=$sdk CAP_TELEMETRY_DISABLED=1 # alat Capacitor tidak perlu mengirim data pemakaian
