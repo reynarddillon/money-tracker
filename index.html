@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Money Tracker</title>
+<meta name="claude:search" content="A personal finance tracker for daily use. It records expenses, income, and transfers by category and wallet, and shows a bank-style statement with a running balance, a monthly spending calendar, charts, cash flow, net worth, and a forecast. It keeps track of bills, recurring transactions, savings goals, and debts. It has a daily spending limit, as many wallets as needed, 30 currencies, eight wallet themes in light and dark mode, and Excel, PDF, and CSV export. The interface is in English or Indonesian.">
+<meta name="description" content="Track expenses and income, plan bills and savings, and see where your money goes and what’s coming up.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131313">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon/ikon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikon/ikon-180.png">
+<link rel="stylesheet" href="gaya.css">
+<script src="js/tema.js"></script>
+<script src="js/bahasa.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-do="skip">Skip to content</a>
+<template id="mark"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="5" y="3" width="17" height="14" rx="1.5" fill="#b23648"/><rect x="7" y="6" width="17" height="12" rx="1.5" fill="#2a66a5"/><path class="saku" d="M3 10h6.5c1.8 0 1.8 3.5 4.5 3.5s2.7-3.5 4.5-3.5H25a1 1 0 0 1 1 1v9.5a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V11a1 1 0 0 1 1-1z"/></svg></template>
+<nav id="nav" aria-label="Main menu"></nav>
+<div id="page">
+  <div id="book" hidden></div>
+  <div id="banner" hidden></div>
+  <main id="main" tabindex="-1"><p class="none soft wait">Loading your transactions</p></main>
+</div>
+<div id="toast" popover="manual"></div>
+<p id="say" class="vh" role="status"></p>
+<dialog id="entry" aria-labelledby="entry-title"></dialog>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<noscript>This app needs JavaScript. Turn it on in your browser settings, then reload the page. <span lang="id">Aplikasi ini perlu JavaScript. Nyalakan di pengaturan browser, lalu muat ulang halamannya.</span></noscript>
+<script src="js/uang.js"></script>
+<script src="js/inti.js"></script>
+<script src="js/ramal.js"></script>
+<script src="js/simpan.js"></script>
+<script src="js/server.js"></script>
+<script src="js/sinkron.js"></script>
+<script src="js/berkas.js"></script>
+<script src="js/contoh.js"></script>
+<script src="js/ikon.js"></script>
+<script src="js/alat.js"></script>
+<script src="js/kurs.js"></script>
+<script src="js/dompet.js"></script>
+<script src="js/layar.js"></script>
+<script src="js/laporan.js"></script>
+<script src="js/grafik.js"></script>
+<script src="js/rencana.js"></script>
+<script src="js/catat.js"></script>
+<script src="js/atur.js"></script>
+<script src="js/buku.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

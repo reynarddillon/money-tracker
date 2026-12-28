@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#f0f0f0"/>
+<g transform="translate(28 28) scale(0.8906)">
+<g transform="rotate(-3 256 200)"><rect x="92" y="70" width="300" height="190" rx="12" fill="#b23648"/><rect x="102" y="80" width="280" height="170" rx="6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/></g>
+<g transform="rotate(2.5 256 200)"><rect x="118" y="112" width="300" height="190" rx="12" fill="#2a66a5"/><rect x="128" y="122" width="280" height="170" rx="6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/></g>
+<g transform="rotate(-1 256 200)"><rect x="100" y="152" width="300" height="190" rx="12" fill="#24804f"/><rect x="110" y="162" width="280" height="170" rx="6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/></g>
+<path d="M76 204h96c26 0 26 52 84 52s58-52 84-52h96a24 24 0 0 1 24 24v146a72 72 0 0 1-72 72H124a72 72 0 0 1-72-72V228a24 24 0 0 1 24-24z" fill="#1c1c1e"/>
+<path d="M80 246v124a48 48 0 0 0 48 48h256a48 48 0 0 0 48-48V246" fill="none" stroke="#fff" stroke-opacity=".34" stroke-width="6" stroke-dasharray="15 12"/>
+</g></svg>

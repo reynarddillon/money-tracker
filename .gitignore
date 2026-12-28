@@ -1,0 +1,12 @@
+# APK dibagikan lewat halaman Releases
+*.apk
+*.aab
+
+# Kunci tanda tangan. Kalau ikut terunggah, orang lain bisa membuat pembaruan palsu
+*.p12
+*.jks
+*.keystore
+kunci.properties
+apk/kunci/
+
+.DS_Store

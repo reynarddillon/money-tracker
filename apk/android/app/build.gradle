@@ -1,0 +1,48 @@
+apply plugin: 'com.android.application'
+
+def signing = file('../../kunci/kunci.properties') // dibuat sekali oleh bangun.sh
+
+android {
+    namespace = "app.dompet.moneytracker"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "app.dompet.moneytracker"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode((findProperty('versionCode') ?: 1) as int)
+        versionName new groovy.json.JsonSlurper().parse(file('../../package.json')).version
+        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' } // semua HP. Dua jenis lainnya hanya untuk emulator
+    }
+    signingConfigs {
+        release {
+            if (signing.exists()) {
+                def key = new Properties()
+                signing.withInputStream { key.load(it) }
+                storeFile file("../../kunci/${key.storeFile}")
+                storePassword key.password
+                keyAlias key.alias
+                keyPassword key.password
+            }
+        }
+    }
+    buildTypes {
+        release {
+            if (signing.exists()) signingConfig signingConfigs.release
+        }
+    }
+}
+
+// Struk dibaca dengan huruf Latin saja. Model huruf lain dibuang supaya APK-nya tidak membengkak.
+configurations.configureEach {
+    if (name.endsWith('RuntimeClasspath')) {
+        ['chinese', 'devanagari', 'japanese', 'korean'].each { exclude group: 'com.google.mlkit', module: "text-recognition-$it" }
+    }
+}
+
+dependencies {
+    implementation "androidx.appcompat:appcompat:$rootProject.ext.androidxAppCompatVersion"
+    implementation "androidx.core:core-splashscreen:$rootProject.ext.coreSplashScreenVersion"
+    implementation project(':capacitor-android')
+}
+
+apply from: 'capacitor.build.gradle'

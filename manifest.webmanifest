@@ -1,0 +1,21 @@
+{
+  "name": "Money Tracker",
+  "short_name": "Money Tracker",
+  "description": "Track expenses and income, plan bills and savings, and see where your money goes and what’s coming up.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikon/ikon-512-penuh.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Add", "url": "./index.html#catat", "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }] },
+    { "name": "Statement", "url": "./index.html#mutasi", "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }] }
+  ]
+}

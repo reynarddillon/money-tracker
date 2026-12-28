@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget setinggi dua baris atau lebih. Isinya juga menjadi contoh di daftar widget, lalu diganti oleh Widget.java.
+     Semua tulisannya mengecil sendiri kalau tempatnya sempit. Batas terkecilnya dalam dp, supaya angkanya tidak terpotong saat huruf HP diperbesar. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_latar"
+    android:clipToOutline="true"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout
+        android:id="@+id/buka"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp">
+
+        <TextView
+            android:id="@+id/judul"
+            android:layout_width="match_parent"
+            android:layout_height="19dp"
+            android:autoSizeMaxTextSize="13dp"
+            android:autoSizeMinTextSize="8dp"
+            android:autoSizeTextType="uniform"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:maxLines="2"
+            android:text="@string/widget_name"
+            android:textColor="@color/abu" />
+
+        <!-- Pengganti judul kalau widgetnya cukup tinggi untuk judul dua baris -->
+        <TextView
+            android:id="@+id/judul_dua"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="2"
+            android:textColor="@color/abu"
+            android:textSize="13dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/angka"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:autoSizeMaxTextSize="27sp"
+            android:autoSizeMinTextSize="7dp"
+            android:autoSizeTextType="uniform"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:text="@string/widget_sample"
+            android:textColor="@color/tinta"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/lewat"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:autoSizeMaxTextSize="27sp"
+            android:autoSizeMinTextSize="7dp"
+            android:autoSizeTextType="uniform"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:textColor="@color/lewat"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/keterangan"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:autoSizeMaxTextSize="12sp"
+            android:autoSizeMinTextSize="8dp"
+            android:autoSizeTextType="uniform"
+            android:text="@string/widget_sample_note"
+            android:textColor="@color/abu" />
+
+        <!-- Pengganti semuanya selama belum ada angka untuk hari ini -->
+        <TextView
+            android:id="@+id/kosong"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:autoSizeMaxTextSize="13sp"
+            android:autoSizeMinTextSize="8dp"
+            android:autoSizeTextType="uniform"
+            android:gravity="top"
+            android:textColor="@color/abu"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/catat"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/tombol"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingEnd="6dp">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="4dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_tambah" />
+
+            <TextView
+                android:id="@+id/catat_teks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text="@string/widget_add"
+                android:textColor="@color/latar"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/pindai"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/tombol_isi"
+            android:contentDescription="@string/shortcut_scan"
+            android:scaleType="center"
+            android:src="@drawable/ic_pindai" />
+    </LinearLayout>
+</LinearLayout>

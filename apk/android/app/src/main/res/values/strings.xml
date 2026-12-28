@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Money Tracker</string>
+    <string name="shortcut_add">Add transaction</string>
+    <string name="shortcut_scan">Scan a receipt</string>
+    <string name="widget_name">Safe to spend today</string>
+    <string name="widget_about">Today’s number, with buttons to add and scan</string>
+    <string name="widget_add">Add</string>
+    <string name="widget_open">Open the app to see today’s number</string>
+    <string name="widget_sample">$42.00</string>
+    <string name="widget_sample_note">Nothing spent yet today</string>
+    <string name="unlock">Unlock</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+<group android:scaleX="0.1225" android:scaleY="0.1225" android:translateX="22.63" android:translateY="22.63">
+<group android:rotation="-3" android:pivotX="256" android:pivotY="200">
+  <path android:pathData="M104,70h276a12,12 0,0 1,12 12v166a12,12 0,0 1,-12 12h-276a12,12 0,0 1,-12 -12v-166a12,12 0,0 1,12 -12z" android:fillColor="#b23648"/>
+  <path android:pathData="M108,80h268a6,6 0,0 1,6 6v158a6,6 0,0 1,-6 6h-268a6,6 0,0 1,-6 -6v-158a6,6 0,0 1,6 -6z" android:strokeColor="#fff" android:strokeWidth="3" android:strokeAlpha="0.5"/>
+</group>
+<group android:rotation="2.5" android:pivotX="256" android:pivotY="200">
+  <path android:pathData="M130,112h276a12,12 0,0 1,12 12v166a12,12 0,0 1,-12 12h-276a12,12 0,0 1,-12 -12v-166a12,12 0,0 1,12 -12z" android:fillColor="#2a66a5"/>
+  <path android:pathData="M134,122h268a6,6 0,0 1,6 6v158a6,6 0,0 1,-6 6h-268a6,6 0,0 1,-6 -6v-158a6,6 0,0 1,6 -6z" android:strokeColor="#fff" android:strokeWidth="3" android:strokeAlpha="0.5"/>
+</group>
+<group android:rotation="-1" android:pivotX="256" android:pivotY="200">
+  <path android:pathData="M112,152h276a12,12 0,0 1,12 12v166a12,12 0,0 1,-12 12h-276a12,12 0,0 1,-12 -12v-166a12,12 0,0 1,12 -12z" android:fillColor="#24804f"/>
+  <path android:pathData="M116,162h268a6,6 0,0 1,6 6v158a6,6 0,0 1,-6 6h-268a6,6 0,0 1,-6 -6v-158a6,6 0,0 1,6 -6z" android:strokeColor="#fff" android:strokeWidth="3" android:strokeAlpha="0.5"/>
+</group>
+<path android:pathData="M76,204h96c26,0 26,52 84,52s58,-52 84,-52h96a24,24 0,0 1,24 24v146a72,72 0,0 1,-72 72H124a72,72 0,0 1,-72 -72V228a24,24 0,0 1,24 -24z" android:fillColor="@color/dompet"/>
+<path android:pathData="M80,246L80,261M80,273L80,288M80,300L80,315M80,327L80,342M80,354L80,369M81.5,381.8L83.7,388.4L86.8,394.6M94.8,404.6L100.1,409.1L106,412.7M118.1,417L125,417.9L132,418M145,418L159,418M172,418L186,418M199,418L213,418M226,418L240,418M253,418L267,418M280,418L294,418M307,418L321,418M334,418L348,418M361,418L375,418M388,417.8L394.8,416.8L401.4,414.7M412.7,408.5L417.9,403.9L422.5,398.7M429.1,386.5L431,379.9L431.9,373M432,360L432,346M432,333L432,319M432,306L432,292M432,279L432,265M432,252L432,246" android:strokeColor="#fff" android:strokeWidth="6" android:strokeAlpha="0.34"/>
+</group>
+</vector>

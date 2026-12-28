@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yang boleh dibaca aplikasi lain lewat menu bagikan. Foto dari kamera juga lewat sini. -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="luar" path="." />
+    <cache-path name="sementara" path="." />
+</paths>

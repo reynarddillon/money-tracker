@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Muncul saat ikon aplikasinya ditekan lama. Alamatnya dibaca oleh js/hp.js. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/pintas_catat"
+        android:shortcutId="catat"
+        android:shortcutShortLabel="@string/shortcut_add">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="moneytracker://catat"
+            android:targetClass="app.dompet.moneytracker.MainActivity"
+            android:targetPackage="app.dompet.moneytracker" />
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/pintas_pindai"
+        android:shortcutId="pindai"
+        android:shortcutShortLabel="@string/shortcut_scan">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="moneytracker://pindai"
+            android:targetClass="app.dompet.moneytracker.MainActivity"
+            android:targetPackage="app.dompet.moneytracker" />
+    </shortcut>
+</shortcuts>

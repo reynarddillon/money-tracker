@@ -1,0 +1,19 @@
+{
+  "appId": "app.dompet.moneytracker",
+  "appName": "Money Tracker",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#00000000"
+  },
+  "plugins": {
+    "SystemBars": {
+      "initialViewportFitValueHint": "cover"
+    },
+    "SplashScreen": {
+      "launchShowDuration": 3000
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_dompet"
+    }
+  }
+}

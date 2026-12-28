@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="latar">#131313</color>
+    <color name="tinta">#ececec</color>
+    <color name="dompet">#303034</color>
+    <color name="kartu">#1d1d1d</color>
+    <color name="isi">#303030</color>
+    <color name="abu">#ababab</color>
+    <color name="lewat">#f3828a</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="latar">#ffffff</color>
+    <color name="tinta">#191919</color>
+    <color name="dompet">#1c1c1e</color>
+    <color name="ikon_latar">#f0f0f0</color>
+    <!-- Widget dan layar kunci, sama dengan warna dasar di gaya.css -->
+    <color name="kartu">#ffffff</color>
+    <color name="isi">#f0f0f0</color>
+    <color name="abu">#5c5c5c</color>
+    <color name="lewat">#bd2f3c</color>
+</resources>

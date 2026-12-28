@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_add">Catat transaksi</string>
+    <string name="shortcut_scan">Pindai struk</string>
+    <string name="widget_name">Aman dipakai hari ini</string>
+    <string name="widget_about">Angka hari ini, dengan tombol Catat dan Pindai</string>
+    <string name="widget_add">Catat</string>
+    <string name="widget_open">Buka aplikasinya untuk melihat angka hari ini</string>
+    <string name="widget_sample">Rp86.000</string>
+    <string name="widget_sample_note">Belum ada pengeluaran hari ini</string>
+    <string name="unlock">Buka kunci</string>
+</resources>

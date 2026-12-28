@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Selama aplikasi berjalan. Warnanya dipakai dialog bawaan HP, misalnya saat memilih dompet, mata uang, dan tanggal. -->
+    <style name="AppTheme.NoActionBar" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tinta</item>
+        <item name="colorPrimaryDark">@color/latar</item>
+        <item name="colorAccent">@color/tinta</item>
+        <item name="android:windowBackground">@color/latar</item>
+    </style>
+
+    <!-- Layar pembuka -->
+    <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/latar</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/pembuka</item>
+        <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
+    </style>
+</resources>
